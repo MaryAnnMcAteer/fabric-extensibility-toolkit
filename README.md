@@ -5,6 +5,17 @@ Welcome to the Microsoft Fabric Extensibility Toolkit. This repository contains 
 [!NOTE]
 The Microsoft Fabric Extensibility Toolkit is an evolution of the Workload Development Kit. If you are starting from scratch we encourage customers and partners to start building using the new Extensibility Toolkit which is focusing on easy fast development and enables Fabric Fundamentals out of the box.
 
+## Learning Notes
+
+This fork is being used to explore the Microsoft Fabric Extensibility Toolkit, its project structure, and the relationship between the Fabric frontend, workload configuration, and .NET backend services.
+
+Initial focus:
+
+- Review the starter workload architecture
+- Identify the C# backend components
+- Understand the development scripts
+- Document the local development workflow
+
 ## Trademarks
 
 This project may contain trademarks or logos for projects, products, or services. Authorized use of Microsoft
